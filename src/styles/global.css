@@ -1,0 +1,211 @@
+:root {
+  --riq-primary: #315B8A;
+  --riq-primary-hover: #26486E;
+  --riq-navy: #18283F;
+  --riq-bg: #F5F7FA;
+  --riq-card: #FFFFFF;
+  --riq-surface-subtle: #F8FAFC;
+  --riq-surface-highlight: #F3F7FC;
+  --riq-surface-sim: #F8FBFF;
+  --riq-secondary-blue: #E8F0FA;
+  --riq-success: #268568;
+  --riq-success-bg: #EDF7F3;
+  --riq-warning: #D99A32;
+  --riq-warning-text: #A87314;
+  --riq-warning-bg: #FDF7EC;
+  --riq-critical: #C84C55;
+  --riq-critical-bg: #FBEFF0;
+  --riq-text: #263445;
+  --riq-muted: #6E7D8F;
+  --riq-border: #E2E8F0;
+  --riq-border-subtle: #EDF2F7;
+  --riq-border-hover: #CBD5E1;
+  --riq-segmented-bg: #EDF1F7;
+  --riq-progress-track: #E9EEF5;
+  --riq-sidebar-bg: #18283F;
+  --riq-sidebar-border: #1E324E;
+  --riq-toast-bg: #18283F;
+  --riq-chart-grid: #EDF2F7;
+  --riq-chart-axis: #6E7D8F;
+  --riq-chart-label: #263445;
+  --riq-chart-dot-active: #18283F;
+  --riq-skeleton-a: #EEF2F6;
+  --riq-skeleton-b: #F6F8FB;
+  --riq-shadow-popover: 0 12px 28px rgba(24, 40, 63, 0.12);
+  --riq-font-display: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  --riq-font-body: 'Public Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  --riq-font-mono: 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace;
+
+  /* Sync Bootstrap 5.3 CSS variables for light theme */
+  --bs-body-bg: var(--riq-bg);
+  --bs-body-color: var(--riq-text);
+  --bs-secondary-color: var(--riq-muted);
+  --bs-border-color: var(--riq-border);
+  color-scheme: light;
+}
+
+[data-theme="dark"] {
+  --riq-primary: #4B83C3;
+  --riq-primary-hover: #3B70AD;
+  --riq-navy: #F1F5F9;
+  --riq-bg: #0B121C;
+  --riq-card: #131D2B;
+  --riq-surface-subtle: #182536;
+  --riq-surface-highlight: #1A2A40;
+  --riq-surface-sim: #162334;
+  --riq-secondary-blue: #1B2D45;
+  --riq-success: #34D399;
+  --riq-success-bg: #102B24;
+  --riq-warning: #FBBF24;
+  --riq-warning-text: #FBBF24;
+  --riq-warning-bg: #2B2212;
+  --riq-critical: #F87171;
+  --riq-critical-bg: #2D171C;
+  --riq-text: #DCE4EE;
+  --riq-muted: #94A3B8;
+  --riq-border: #243246;
+  --riq-border-subtle: #1C293B;
+  --riq-border-hover: #364963;
+  --riq-segmented-bg: #0F1724;
+  --riq-progress-track: #223044;
+  --riq-sidebar-bg: #0E1726;
+  --riq-sidebar-border: #1C2A3E;
+  --riq-toast-bg: #1B293C;
+  --riq-chart-grid: #1F2D40;
+  --riq-chart-axis: #94A3B8;
+  --riq-chart-label: #DCE4EE;
+  --riq-chart-dot-active: #F1F5F9;
+  --riq-skeleton-a: #1A2638;
+  --riq-skeleton-b: #223147;
+  --riq-shadow-popover: 0 14px 32px rgba(0, 0, 0, 0.45);
+
+  /* Sync Bootstrap 5.3 CSS variables for dark theme */
+  --bs-body-bg: var(--riq-bg);
+  --bs-body-color: var(--riq-text);
+  --bs-secondary-color: var(--riq-muted);
+  --bs-border-color: var(--riq-border);
+  color-scheme: dark;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  margin: 0;
+  padding: 0;
+  background-color: var(--riq-bg);
+  color: var(--riq-text);
+  font-family: var(--riq-font-body);
+  font-size: 14px;
+  line-height: 1.55;
+  -webkit-font-smoothing: antialiased;
+  transition: background-color 160ms ease, color 160ms ease;
+}
+
+h1, h2, h3, h4, h5, h6 {
+  font-family: var(--riq-font-display);
+  color: var(--riq-navy);
+  letter-spacing: -0.015em;
+  text-wrap: balance;
+}
+
+[data-theme="dark"] h1,
+[data-theme="dark"] h2,
+[data-theme="dark"] h3,
+[data-theme="dark"] h4,
+[data-theme="dark"] h5,
+[data-theme="dark"] h6 {
+  letter-spacing: 0.005em;
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+.font-mono-num {
+  font-family: var(--riq-font-mono);
+  font-variant-numeric: tabular-nums;
+}
+
+a {
+  color: var(--riq-primary);
+  text-decoration: none;
+}
+
+a:hover {
+  color: var(--riq-primary-hover);
+}
+
+button:focus-visible,
+a:focus-visible,
+input:focus-visible,
+select:focus-visible,
+textarea:focus-visible {
+  outline: 2px solid var(--riq-primary);
+  outline-offset: 2px;
+}
+
+/* App Shell Layout */
+.riq-shell {
+  display: flex;
+  min-height: 100vh;
+  background-color: var(--riq-bg);
+}
+
+.riq-main-wrapper {
+  flex: 1;
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+}
+
+.riq-content {
+  flex: 1;
+  padding: 24px 28px 40px;
+  max-width: 1440px;
+  width: 100%;
+  margin: 0 auto;
+}
+
+@media (max-width: 991.98px) {
+  .riq-content {
+    padding: 18px 16px 32px;
+  }
+}
+
+/* Print layout for Meeting Briefings always renders crisp light paper */
+@media print {
+  :root,
+  [data-theme="dark"] {
+    --riq-bg: #FFFFFF;
+    --riq-card: #FFFFFF;
+    --riq-navy: #18283F;
+    --riq-text: #1E293B;
+    --riq-muted: #475569;
+    --riq-border: #CBD5E1;
+  }
+  body {
+    background: #FFFFFF !important;
+    color: #000000 !important;
+  }
+  .riq-sidebar,
+  .riq-topbar,
+  .no-print {
+    display: none !important;
+  }
+  .riq-main-wrapper,
+  .riq-content {
+    padding: 0 !important;
+    margin: 0 !important;
+    max-width: 100% !important;
+  }
+  .riq-card {
+    border: 1px solid #CBD5E1 !important;
+    box-shadow: none !important;
+    break-inside: avoid;
+  }
+}

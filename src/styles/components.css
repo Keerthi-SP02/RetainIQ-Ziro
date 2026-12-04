@@ -1,0 +1,350 @@
+/* Flat single-elevation cards */
+.riq-card {
+  background-color: var(--riq-card);
+  border: 1px solid var(--riq-border);
+  border-radius: 9px;
+  padding: 18px 20px;
+  transition: background-color 160ms ease, border-color 160ms ease;
+}
+
+.riq-card-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  padding-bottom: 12px;
+  margin-bottom: 14px;
+  border-bottom: 1px solid var(--riq-border-subtle);
+}
+
+.riq-card-title {
+  font-family: var(--riq-font-display);
+  font-size: 15px;
+  font-weight: 600;
+  color: var(--riq-navy);
+  margin: 0;
+}
+
+.riq-card-subtitle {
+  font-size: 12.5px;
+  color: var(--riq-muted);
+  margin: 2px 0 0;
+}
+
+/* Stat Card */
+.riq-stat-card {
+  background-color: var(--riq-card);
+  border: 1px solid var(--riq-border);
+  border-radius: 9px;
+  padding: 15px 16px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: 8px;
+  transition: background-color 160ms ease, border-color 160ms ease;
+}
+
+.riq-stat-label {
+  font-size: 12px;
+  font-weight: 500;
+  color: var(--riq-muted);
+  line-height: 1.3;
+}
+
+.riq-stat-value {
+  font-family: var(--riq-font-display);
+  font-size: 24px;
+  font-weight: 700;
+  color: var(--riq-navy);
+  line-height: 1.15;
+  font-variant-numeric: tabular-nums;
+}
+
+.riq-stat-meta {
+  font-size: 12px;
+  color: var(--riq-muted);
+  display: flex;
+  align-items: center;
+  gap: 4px;
+}
+
+/* Risk indicators (icon + text, never color alone, no pill clutter) */
+.riq-risk-text {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  font-size: 12.5px;
+  font-weight: 600;
+  white-space: nowrap;
+}
+
+.riq-risk-low {
+  color: var(--riq-success);
+}
+
+.riq-risk-medium {
+  color: var(--riq-warning-text);
+}
+
+.riq-risk-critical {
+  color: var(--riq-critical);
+}
+
+/* Enterprise Buttons */
+.riq-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 7px;
+  padding: 8px 15px;
+  border-radius: 7px;
+  font-size: 13px;
+  font-weight: 600;
+  border: 1px solid transparent;
+  cursor: pointer;
+  transition: background-color 140ms ease, border-color 140ms ease, color 140ms ease;
+  white-space: nowrap;
+  flex-shrink: 0;
+}
+
+.riq-btn:disabled {
+  opacity: 0.55;
+  cursor: not-allowed;
+}
+
+.riq-btn-primary {
+  background-color: var(--riq-primary);
+  color: #FFFFFF;
+}
+
+.riq-btn-primary:hover:not(:disabled) {
+  background-color: var(--riq-primary-hover);
+  color: #FFFFFF;
+}
+
+.riq-btn-secondary {
+  background-color: var(--riq-card);
+  color: var(--riq-text);
+  border-color: var(--riq-border);
+}
+
+.riq-btn-secondary:hover:not(:disabled) {
+  background-color: var(--riq-surface-subtle);
+  border-color: var(--riq-border-hover);
+}
+
+.riq-btn-danger {
+  background-color: var(--riq-critical);
+  color: #FFFFFF;
+}
+
+.riq-btn-danger:hover:not(:disabled) {
+  background-color: #B43D46;
+}
+
+.riq-btn-sm {
+  padding: 5px 11px;
+  font-size: 12.5px;
+}
+
+/* Enterprise Tables */
+.riq-table-wrap {
+  width: 100%;
+  overflow-x: auto;
+}
+
+.riq-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 13px;
+}
+
+.riq-table th {
+  text-align: left;
+  font-size: 11.5px;
+  font-weight: 600;
+  color: var(--riq-muted);
+  padding: 9px 12px;
+  border-bottom: 1px solid var(--riq-border);
+  white-space: nowrap;
+}
+
+.riq-table td {
+  padding: 10px 12px;
+  border-bottom: 1px solid var(--riq-border-subtle);
+  color: var(--riq-text);
+  vertical-align: middle;
+}
+
+.riq-table tbody tr {
+  transition: background-color 120ms ease;
+}
+
+.riq-table tbody tr:hover {
+  background-color: var(--riq-surface-subtle);
+}
+
+.riq-table tbody tr.clickable {
+  cursor: pointer;
+}
+
+.riq-table th.num,
+.riq-table td.num {
+  text-align: right;
+  font-variant-numeric: tabular-nums;
+}
+
+/* Progress Bar */
+.riq-progress-track {
+  width: 100%;
+  height: 7px;
+  background-color: var(--riq-progress-track);
+  border-radius: 4px;
+  overflow: hidden;
+}
+
+.riq-progress-fill {
+  height: 100%;
+  border-radius: 4px;
+  transition: width 220ms cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+/* Segmented Filter Controls */
+.riq-segmented {
+  display: inline-flex;
+  align-items: center;
+  gap: 2px;
+  padding: 3px;
+  background-color: var(--riq-segmented-bg);
+  border-radius: 7px;
+}
+
+.riq-segmented-btn {
+  border: none;
+  background: transparent;
+  padding: 5px 11px;
+  font-size: 12.5px;
+  font-weight: 500;
+  color: var(--riq-muted);
+  border-radius: 5px;
+  cursor: pointer;
+  white-space: nowrap;
+  transition: background-color 140ms ease, color 140ms ease;
+}
+
+.riq-segmented-btn.active {
+  background-color: var(--riq-card);
+  color: var(--riq-navy);
+  box-shadow: 0 1px 2px rgba(0, 0, 0, 0.14);
+}
+
+/* Form Controls */
+.riq-input,
+.riq-select,
+.riq-textarea {
+  width: 100%;
+  padding: 8px 11px;
+  border: 1px solid var(--riq-border);
+  border-radius: 7px;
+  background-color: var(--riq-card);
+  color: var(--riq-text);
+  font-size: 13px;
+  font-family: var(--riq-font-body);
+}
+
+.riq-input::placeholder,
+.riq-textarea::placeholder {
+  color: var(--riq-muted);
+}
+
+.riq-input:focus,
+.riq-select:focus,
+.riq-textarea:focus {
+  border-color: var(--riq-primary);
+  outline: none;
+}
+
+/* Simulator ticket selection card */
+.riq-ticket-option {
+  text-align: left;
+  padding: 12px 14px;
+  border-radius: 8px;
+  border: 1px solid var(--riq-border);
+  background-color: var(--riq-card);
+  color: var(--riq-text);
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+  cursor: pointer;
+  transition: background-color 140ms ease, border-color 140ms ease;
+}
+
+.riq-ticket-option:hover {
+  background-color: var(--riq-surface-subtle);
+}
+
+.riq-ticket-option.selected {
+  border-color: var(--riq-primary);
+  background-color: var(--riq-surface-highlight);
+}
+
+/* Toast Notifications */
+.riq-toast-stack {
+  position: fixed;
+  bottom: 20px;
+  right: 20px;
+  z-index: 1080;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  max-width: 360px;
+}
+
+.riq-toast {
+  background-color: var(--riq-toast-bg);
+  color: #FFFFFF;
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  padding: 11px 14px;
+  border-radius: 8px;
+  box-shadow: 0 10px 24px rgba(15, 23, 42, 0.26);
+  font-size: 13px;
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 10px;
+}
+
+/* Modal Backdrop */
+.riq-modal-backdrop {
+  position: fixed;
+  inset: 0;
+  background-color: rgba(11, 18, 28, 0.62);
+  z-index: 1070;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 16px;
+}
+
+.riq-modal {
+  background: var(--riq-card);
+  border: 1px solid var(--riq-border);
+  border-radius: 10px;
+  max-width: 460px;
+  width: 100%;
+  padding: 20px 22px;
+  box-shadow: var(--riq-shadow-popover);
+}
+
+/* Loading Skeleton */
+.riq-skeleton {
+  background: linear-gradient(90deg, var(--riq-skeleton-a) 25%, var(--riq-skeleton-b) 50%, var(--riq-skeleton-a) 75%);
+  background-size: 200% 100%;
+  animation: riqShimmer 1.4s infinite;
+  border-radius: 5px;
+}
+
+@keyframes riqShimmer {
+  0% { background-position: 200% 0; }
+  100% { background-position: -200% 0; }
+}
