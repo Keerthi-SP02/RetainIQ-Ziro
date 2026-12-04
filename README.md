@@ -94,7 +94,7 @@ npm run dev
 2. **Build Command:** `npm run build`
 3. **Output Directory:** `dist`
 4. Add Environment Variable:
-   - `VITE_API_URL=https://retainiq-ziro.onrender.com`
+   - `VITE_API_URL=https://retainiq-ziro-1.onrender.com`
 5. Deploy — `vercel.json` handles React Router fallback routing automatically.
 
 ---
