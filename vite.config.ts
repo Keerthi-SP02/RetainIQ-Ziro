@@ -31,6 +31,7 @@ export default defineConfig(() => {
       },
     ],
     build: {
+      outDir: path.resolve(ROOT_DIR, 'dist'),
       chunkSizeWarningLimit: 800,
       rolldownOptions: {
         output: {
